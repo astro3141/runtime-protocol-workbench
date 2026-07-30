@@ -1,0 +1,19 @@
+{
+  "recipe_version": 1,
+  "name": "demo-result-code-toggle",
+  "target_kind": "network_payload",
+  "operations": [
+    {
+      "operation": "replace_bytes",
+      "offset": 12,
+      "expected_hex": "01",
+      "value_hex": "00"
+    }
+  ],
+  "safety": {
+    "allowed_target_profiles": [
+      "local-mock"
+    ],
+    "dry_run_by_default": true
+  }
+}

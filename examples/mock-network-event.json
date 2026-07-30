@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "event_id": "evt-network-001",
+  "run_id": "run-demo-login-01",
+  "timestamp_ns": 1785375001110000000,
+  "source_kind": "network",
+  "event_type": "message.received",
+  "summary": "Demo login response received",
+  "direction": "server_to_client",
+  "correlation": {
+    "connection_id": "conn-demo-01",
+    "transaction_id": "tx-demo-login",
+    "parent_event_id": null,
+    "trace_id": null,
+    "thread_id": null
+  },
+  "producer": {
+    "name": "mitmproxy",
+    "tool_version": "unknown",
+    "adapter": "rpw-mitmproxy",
+    "adapter_version": "0.0.1"
+  },
+  "data": {
+    "protocol": "mock-binary",
+    "message_kind": "login_response",
+    "result_code": 1,
+    "payload_length": 16
+  },
+  "provider_data": {
+    "flow_id": "mock-flow-01",
+    "from_client": false
+  },
+  "artifact_refs": [
+    {
+      "artifact_id": "artifact-network-001",
+      "role": "original_payload",
+      "media_type": "application/octet-stream",
+      "sha256": "mock-sha256-not-a-real-payload",
+      "size": 16
+    }
+  ]
+}

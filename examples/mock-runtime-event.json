@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "event_id": "evt-runtime-001",
+  "run_id": "run-demo-login-01",
+  "timestamp_ns": 1785375001118000000,
+  "source_kind": "instrumentation",
+  "event_type": "function.enter",
+  "summary": "Demo response parser entered",
+  "direction": null,
+  "correlation": {
+    "connection_id": "conn-demo-01",
+    "transaction_id": "tx-demo-login",
+    "parent_event_id": "evt-network-001",
+    "trace_id": null,
+    "thread_id": 4120
+  },
+  "producer": {
+    "name": "frida",
+    "tool_version": "unknown",
+    "adapter": "rpw-frida",
+    "adapter_version": "0.0.1"
+  },
+  "data": {
+    "module": "demo-client",
+    "symbol": "parse_login_response",
+    "arguments": {
+      "buffer_length": 16
+    }
+  },
+  "provider_data": {
+    "process_id": 1000
+  },
+  "artifact_refs": []
+}
